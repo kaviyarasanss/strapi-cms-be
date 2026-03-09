@@ -1,0 +1,33 @@
+{
+  "name": "cms-be-sat",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Blog CMS Backend — Strapi v4 + PostgreSQL + JWT Auth",
+  "scripts": {
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "build": "strapi build",
+    "strapi": "strapi",
+    "seed": "node database/seeds/seed.js"
+  },
+  "dependencies": {
+    "@strapi/plugin-i18n": "4.25.9",
+    "@strapi/plugin-users-permissions": "4.25.9",
+    "@strapi/provider-upload-local": "4.25.9",
+    "@strapi/strapi": "4.25.9",
+    "axios": "^1.7.2",
+    "pg": "8.11.3",
+    "pg-connection-string": "2.6.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^5.3.4",
+    "styled-components": "^5.3.11"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+  }
+}

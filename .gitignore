@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.npm
+
+# Environment variables — NEVER commit real .env
+.env
+.env.local
+
+# Strapi build output
+build/
+.cache/
+.strapi/
+
+# Uploaded files
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Temporary
+*.tmp
+*.bak
